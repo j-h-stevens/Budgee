@@ -1,0 +1,357 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Outlook Plugin Design System - Microsoft Office Integration */
+
+@layer base {
+  :root {
+    /* Core backgrounds and text - Outlook light theme */
+    --background: 0 0% 98%;
+    --foreground: 0 0% 20%;
+
+    /* Card components */
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 20%;
+
+    /* Popover components */
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 20%;
+
+    /* Primary - Microsoft blue for Office integration */
+    --primary: 207 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 207 100% 60%;
+    --primary-dark: 207 100% 40%;
+
+    /* Secondary - Office gray */
+    --secondary: 0 0% 95%;
+    --secondary-foreground: 0 0% 20%;
+
+    /* Muted backgrounds */
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 50%;
+
+    /* Accent colors */
+    --accent: 207 100% 95%;
+    --accent-foreground: 207 100% 50%;
+
+    /* Status colors */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+    --warning: 45 93% 47%;
+    --warning-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Urgency indicators */
+    --urgent: 0 84% 60%;
+    --urgent-light: 0 84% 96%;
+    --high-priority: 330 75% 65%;
+    --high-priority-light: 330 75% 96%;
+    --medium-priority: 25 95% 55%;
+    --medium-priority-light: 25 95% 96%;
+    --low-priority: 120 65% 45%;
+    --low-priority-light: 120 65% 96%;
+
+    /* Interactive elements */
+    --border: 0 0% 85%;
+    --input: 0 0% 100%;
+    --ring: 207 100% 50%;
+
+    /* Copilot AI specific */
+    --ai-accent: 270 100% 70%;
+    --ai-accent-light: 270 100% 96%;
+    --ai-glow: 270 100% 80%;
+
+    /* Surfaces and elevation */
+    --surface-1: 0 0% 99%;
+    --surface-2: 0 0% 97%;
+    --surface-3: 0 0% 95%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-light)));
+    --gradient-ai: linear-gradient(135deg, hsl(var(--ai-accent)), hsl(var(--ai-glow)));
+    --gradient-surface: linear-gradient(180deg, hsl(var(--surface-1)), hsl(var(--surface-2)));
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(215 25% 15% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(215 25% 15% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(215 25% 15% / 0.1);
+    --shadow-xl: 0 20px 25px -5px hsl(215 25% 15% / 0.1);
+    --shadow-ai: 0 4px 20px hsl(var(--ai-accent) / 0.2);
+
+    /* Animations */
+    --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-normal: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-slow: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Core backgrounds and text - Outlook dark theme */
+    --background: 0 0% 10%;
+    --foreground: 0 0% 95%;
+
+    /* Card components */
+    --card: 0 0% 14%;
+    --card-foreground: 0 0% 95%;
+
+    /* Popover components */
+    --popover: 0 0% 14%;
+    --popover-foreground: 0 0% 95%;
+
+    /* Primary - Microsoft blue for dark mode */
+    --primary: 207 100% 60%;
+    --primary-foreground: 0 0% 10%;
+    --primary-light: 207 100% 70%;
+    --primary-dark: 207 100% 50%;
+
+    /* Secondary - Dark Office surfaces */
+    --secondary: 0 0% 16%;
+    --secondary-foreground: 0 0% 95%;
+
+    /* Muted backgrounds */
+    --muted: 0 0% 16%;
+    --muted-foreground: 0 0% 70%;
+
+    /* Accent colors */
+    --accent: 0 0% 18%;
+    --accent-foreground: 207 100% 60%;
+
+    /* Status colors (slightly adjusted for dark mode) */
+    --success: 142 76% 45%;
+    --success-foreground: 215 28% 7%;
+    --warning: 45 93% 55%;
+    --warning-foreground: 215 28% 7%;
+    --destructive: 0 84% 65%;
+    --destructive-foreground: 215 28% 7%;
+
+    /* Urgency indicators */
+    --urgent: 0 84% 65%;
+    --urgent-light: 0 84% 15%;
+    --high-priority: 330 75% 70%;
+    --high-priority-light: 330 75% 15%;
+    --medium-priority: 25 95% 60%;
+    --medium-priority-light: 25 95% 15%;
+    --low-priority: 120 65% 50%;
+    --low-priority-light: 120 65% 15%;
+
+    /* Interactive elements */
+    --border: 0 0% 22%;
+    --input: 0 0% 16%;
+    --ring: 207 100% 60%;
+
+    /* Copilot AI specific */
+    --ai-accent: 270 100% 75%;
+    --ai-accent-light: 270 100% 15%;
+    --ai-glow: 270 100% 80%;
+
+    /* Surfaces and elevation */
+    --surface-1: 0 0% 12%;
+    --surface-2: 0 0% 16%;
+    --surface-3: 0 0% 20%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-light)));
+    --gradient-ai: linear-gradient(135deg, hsl(var(--ai-accent)), hsl(var(--ai-glow)));
+    --gradient-surface: linear-gradient(180deg, hsl(var(--surface-1)), hsl(var(--surface-2)));
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.2);
+    --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.3);
+    --shadow-lg: 0 10px 15px -3px hsl(0 0% 0% / 0.3);
+    --shadow-xl: 0 20px 25px -5px hsl(0 0% 0% / 0.4);
+    --shadow-ai: 0 4px 20px hsl(var(--ai-accent) / 0.3);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  /* Custom scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-border rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-border/80;
+  }
+}
+
+@layer components {
+  /* Priority badges */
+  .priority-urgent {
+    @apply bg-red-500/10 text-red-600 border-red-500/20 !important;
+  }
+  
+  .priority-high {
+    @apply bg-pink-500/10 text-pink-600 border-pink-500/20 !important;
+  }
+  
+  .priority-medium {
+    @apply bg-orange-500/10 text-orange-600 border-orange-500/20 !important;
+  }
+  
+  .priority-low {
+    @apply bg-yellow-500/10 text-yellow-600 border-yellow-500/20 !important;
+  }
+
+  /* Sentiment badges */
+  .sentiment-excited {
+    @apply bg-orange-500/10 text-orange-600 border border-orange-500/20;
+  }
+  
+  .sentiment-happy {
+    @apply bg-green-500/10 text-green-600 border border-green-500/20;
+  }
+  
+  .sentiment-anxious {
+    @apply bg-purple-500/10 text-purple-600 border border-purple-500/20;
+  }
+  
+  .sentiment-frustrated {
+    @apply bg-red-500/10 text-red-600 border border-red-500/20;
+  }
+  
+  .sentiment-concerned {
+    @apply bg-amber-500/10 text-amber-600 border border-amber-500/20;
+  }
+  
+  .sentiment-confident {
+    @apply bg-blue-500/10 text-blue-600 border border-blue-500/20;
+  }
+  
+  .sentiment-neutral {
+    @apply bg-gray-500/10 text-gray-600 border border-gray-500/20;
+  }
+
+  /* AI enhancements */
+  .ai-gradient {
+    background: hsl(var(--gradient-ai));
+  }
+  
+  .ai-glow {
+    box-shadow: var(--shadow-ai);
+  }
+
+  /* Interactive hover effects */
+  .hover-lift {
+    @apply transition-all duration-200 hover:scale-[1.02] hover:shadow-md;
+  }
+
+  .hover-glow {
+    @apply transition-all duration-300 hover:shadow-lg;
+  }
+
+  .hover-scale {
+    @apply transition-transform duration-200 hover:scale-105;
+  }
+
+  .hover-rotate {
+    @apply transition-transform duration-300 hover:rotate-6;
+  }
+
+  /* Status indicators */
+  .status-online {
+    @apply bg-success;
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  .status-working {
+    @apply bg-warning;
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  .status-paused {
+    @apply bg-muted-foreground;
+  }
+
+  /* Loading animations */
+  .loading-shimmer {
+    background: linear-gradient(90deg, hsl(var(--muted)) 25%, hsl(var(--surface-2)) 50%, hsl(var(--muted)) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+  }
+
+  @keyframes shimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+  }
+
+  /* Typing indicator */
+  .typing-indicator {
+    animation: typing 1.4s infinite ease-in-out;
+  }
+
+  .typing-indicator:nth-child(2) {
+    animation-delay: 0.2s;
+  }
+
+  .typing-indicator:nth-child(3) {
+    animation-delay: 0.4s;
+  }
+
+  @keyframes typing {
+    0%, 60%, 100% { transform: translateY(0); }
+    30% { transform: translateY(-10px); }
+  }
+
+  /* Staggered animations */
+  .stagger-1 { animation-delay: 0.1s; }
+  .stagger-2 { animation-delay: 0.2s; }
+  .stagger-3 { animation-delay: 0.3s; }
+  .stagger-4 { animation-delay: 0.4s; }
+  .stagger-5 { animation-delay: 0.5s; }
+
+  /* Number counter animation */
+  .number-counter {
+    animation: count-up 0.8s ease-out;
+  }
+
+  @keyframes count-up {
+    from { transform: scale(1.2); }
+    to { transform: scale(1); }
+  }
+}
